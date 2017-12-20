@@ -1,6 +1,6 @@
 # MVP List
 
-muuv a Strava clone, is a social media application that allows to track athletic activity. It allows user to share and create workout routes, as well as share statistics from each workout. 
+muuv a Strava clone, is a social media application that allows athletes to track run and cycling activity. It allows users to share and create workout routes, as well as share statistics from each workout. 
 
 **1. New account creation, login, and guest/demo login**<br>
 **2. A production README**<br>
