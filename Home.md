@@ -1,8 +1,6 @@
-
-***
 Welcome to the muuv wiki!
 
-### muuv Design Documents
+##### muuv Design Documents
 
 
 ***
