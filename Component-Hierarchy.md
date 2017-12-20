@@ -1,21 +1,21 @@
 React Component Hiearchy
 
-Functional Component Hierarchy
-Root
-App
-NavBar
-MainPage
-Footer
+Functional Component Hierarchy<br>
+Root<br>
+App<br>
+NavBar<br>
+MainPage<br>
+Footer<br>
 
 
 
-NavBar
-NavBar
-Components:
-SessionButtonsContainer + SessionButtons
-State: session
+NavBar<br>
+NavBar<br>
+Components:<br>
+SessionButtonsContainer + SessionButtons<br>
+State: session<br>
 
-Session
-SessionFormContainer + SessionForm
-Route: /#/login and /#/signup
-State: errors.login
+Session<br>
+SessionFormContainer + SessionForm<br>
+Route: /#/login and /#/signup<br>
+State: errors.login<br>
