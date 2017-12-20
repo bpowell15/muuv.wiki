@@ -3,3 +3,5 @@
 ![WORKOUT FEED WIREFRAME](https://i.imgur.com/hfscZPl.png)
 ![WORKOUT OVERVIEW WIREFRAME](https://i.imgur.com/uOlhjuK.png)
 ![WORKOUT ANALYSIS WIREFRAME](https://i.imgur.com/jb1v0rI.png)
+![SIGN UP WIREFRAME](https://i.imgur.com/jb1v0rI.png)
+![PROFILE PAGE WIREFRAME](https://i.imgur.com/OESB17z.png)
