@@ -2,8 +2,6 @@ Welcome to the muuv wiki!
 
 # muuv Design Documents
 
-
-***
 - [MVP List](https://github.com/bpowell15/muuv/wiki/MVP-List)<br>
 - [Wireframes](https://github.com/bpowell15/muuv/wiki/Wireframes)<br>
 - [Component Hierarchy](https://github.com/bpowell15/muuv/wiki/Component-Hierarchy)<br>
