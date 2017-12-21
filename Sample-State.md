@@ -40,8 +40,8 @@
       1:  {
         id: 1,
         title: "Broadway Route",
-        start_point: "37.708729, -122.452868",
-        end_point: "37.831325, -122.523382",
+        start_point: "40.767806, -73.9818638",
+        end_point: "40.707730, -74.011585",
         type: "ride",
         user_id: 11,
         distance: 36.7,
@@ -50,8 +50,8 @@
       2:  {
         id: 2,
         title: "Loop around the woods",
-        start_point: "37.891267, -122.569239",
-        end_point: "37.901708, -122.602422",
+        start_point: "40.767187, -73.977145",
+        end_point: "40.767187, -73.977145",
         type: "ride",
         user_id: 23,
         distance: 7.6,
@@ -60,8 +60,8 @@
       3:  {
         id: 3,
         title: "Brooklyn to LES",
-        start_point: "34.038200, -118.377271",
-        end_point: "34.018223, -118.492871",
+        start_point: "40.767806, -73.981863",
+        end_point: "40.710476, -73.961086",
         type: "run"
         user_id: 25,
         distance: 8.7,
