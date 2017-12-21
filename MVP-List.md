@@ -6,7 +6,7 @@ muuv a Strava clone, is a social media application that allows athletes to track
 ### 2. A production README<br>
 ### 3. Hosting on Heroku<br>
 ### 4. Creating Routes<br>
-* Users can create workout routes manually and via gps tracking
+* Users can create workout routes via clicks on a map
 * Adequate styling 
 * Bug-free, seamless navigation
 * Adequate and appropriate seeds to demonstrate the feature<br>
