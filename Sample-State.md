@@ -9,7 +9,6 @@
         duration: "00:35:00",
         speed: 15.1,
         user_id: 3,
-        stat_id: [4, 2, 1, 3],
         route_id: 1,
         created_at: "Fri, 10 January 2018 12:16:08"
       },
@@ -20,7 +19,6 @@
         duration: "4:13:20",
         speed: 18.3,
         user_id: 2,
-        stat_id: [3, 4, 11, 2],
         route_id: 2,
         created_at: "Mon, 1 January 2017 09:39:47"
       },
@@ -31,7 +29,6 @@
         duration: "00:42:35",
         speed: 1.8,
         user_id: 25,
-        stat_id: [13, 4, 11, 22, 6],
         route_id: 1,
         created_at: "Fri, 13 October 2017 14:56:12"
       }
@@ -45,7 +42,8 @@
         type: "ride",
         user_id: 11,
         distance: 36.7,
-        elevation: 2011
+        elevation: 2011,
+        estimated-duration: 370
       },
       2:  {
         id: 2,
@@ -55,7 +53,8 @@
         type: "ride",
         user_id: 23,
         distance: 7.6,
-        elevation: 430
+        elevation: 430,
+        estimated-duration: 54
       },
       3:  {
         id: 3,
@@ -65,7 +64,8 @@
         type: "run"
         user_id: 25,
         distance: 8.7,
-        elevation: 279
+        elevation: 279,
+        estimated-duration: 60
       }
     },
   users: {
@@ -73,25 +73,34 @@
       name: 'Joe Slow',
       height: 6.1,
       weight: 197,
-      workout_ids: [3, 1, 2], 
+      workout_ids: [3, 1, 2],
       route_ids: [2, 4],
     },
     2:  {
       name: 'Michelle Baller',
       height: 5.4,
       weight: 115,
-      workout_ids: [3, 1, 2], 
+      workout_ids: [3, 1, 2],
       route_ids: [3, 7],
     },
     3:  {
       name: 'Tay Swift',
       height: 5.6,
       weight: 125,
-      workout_ids: [3, 1, 2], 
+      workout_ids: [3, 1, 2],
       route_ids: [1, 8],
     },
   }
-  }
+  session: {
+          id: 2
+         },
+     ui: {
+   errors: {
+         sessionErrors: ['Incorrect username or password'],
+         workoutErrors: ['Some fields cannot be left blank'],
+           routeErrors: ['Invalid route']
+           }
+         }
 }
 
 ```
