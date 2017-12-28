@@ -97,5 +97,22 @@
     - Elevation Gain Graph Container
     - Footer 
   
-
+### Session
+  * New Session 
+    - Nav Bar 
+      * Logo 
+      * Sign Up 
+    - Sign In Form Container 
+      * Username Input 
+      * Password Input 
+      * Sign In Button 
+      * Link to Sign up 
+    - Footer 
+  * New User 
+    - Current Page Hierarchy 
+    - Sign Up Modal 
+      * Username Input 
+      * Password Input 
+      * Sign Up Button
+      * Link to Sign In 
 
