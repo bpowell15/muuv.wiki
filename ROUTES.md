@@ -1,5 +1,3 @@
-# **ROUTES**
-
 # Frontend Routes
 
 * /login
