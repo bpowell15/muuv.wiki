@@ -115,4 +115,7 @@
       * Password Input 
       * Sign Up Button
       * Link to Sign In 
+### Footer 
+ * Footer Container 
+   - Links to Personal Sites 
 
