@@ -1,4 +1,4 @@
-# Frontend Routes
+# Frontend ROUTES
 
 * /login
 * /signup
@@ -9,7 +9,7 @@
 * /routes/:routeId/new -create a route
 * /routes/:routeID/ - route show
 
-# API Endpoints
+# Backend ROUTES
 
 ### HTML 
 * GET / StaticPagesController#root
