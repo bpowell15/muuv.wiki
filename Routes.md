@@ -1,15 +1,32 @@
 # Frontend Routes
-* /login
-* /signup 
-* /users/:userId - user profile 
-* /feed - workout feed, homepage 
-* /workout/new - create workout 
-* /workouts/:workoutId - workout show 
-* /workouts/:workoutId/edit - update a workout 
-* /routes/routeId/new -create a route
-* /routes/routeID/ - route show 
 
-# API Endpoints 
+* /login
+* /signup
+* /workouts - workout index, homepage
+* /workouts/:workoutId - workout show page
+* /workouts/new - create workout
+* /routes - routes index
+* /routes/:routeId/new -create a route
+* /routes/:routeID/ - route show
+
+# API Endpoints
+
+### HTML 
+* GET / StaticPagesController#root
 
 ### users 
-* GET /api/users - return the 
+* POST /api/users - signs a user up
+
+### Session
+* POST /api/session - log in
+* DELETE /api/session - log out
+
+### Workouts 
+* GET /api/workouts - returns relevant workouts
+* GET /api/workouts/:workoutId - returns a workout
+* POST /api/workouts - creates a workout
+
+### Routes 
+* GET /api/routes - returns relevant routes
+* GET /api/routes/:routeId - returns a route
+* POST /api/routes - creates a route
