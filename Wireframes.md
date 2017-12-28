@@ -1,5 +1,5 @@
-### Session#NULL <br>
-![SESSION NULL](https://i.imgur.com/zU80Alt.png)
+### ROOT <br>
+![ROOT](https://i.imgur.com/zU80Alt.png)
 ### Session#NEW <br>
 ![SESSION NEW](https://i.imgur.com/AFqGdTV.png)
 ### Session#SIGNUP <br>
