@@ -1,4 +1,4 @@
-Users 
+### Users 
   * username 
   * password_digest 
   * session_token 
@@ -8,7 +8,7 @@ Users
   * height 
   * weight 
 
-Workouts 
+### Workouts 
   * title 
   * description
   * distance 
@@ -16,7 +16,7 @@ Workouts
   * user_id 
   * route_id 
 
-Routes 
+### Routes 
   * title  
   * description
   * distance 
