@@ -1,21 +1,101 @@
 ### React Component Hiearchy
 
-# Functional Component Hierarchy<br>
-* Root<br>
-- App<br>
-- NavBar<br>
-- MainPage<br>
-- Footer<br>
+# Functional Component Hierarchy
+### Root
+  - App
+  - NavBar
+  - MainPage
+  - Footer
+
+### NavBar<br>
+  * Logo 
+    - Link To Workouts Index 
+  * Nav Links Dropdown 
+    - Workout Index 
+    - Route Index 
+  * Current User Profile Pic 
+  * Add Workout/Routes Dropdown 
+    - Create Workout 
+    - Create Route 
+    
+### Workouts 
+  * Workout Create 
+    - NavBar 
+    - Create Workout Form Container 
+      * Workout Form 
+        + Distance Input
+        + Elevation Gain Input
+        + Duration Input
+    - Footer
+  * Workout Index
+    - Nav Bar 
+    - Workouts Container 
+      * Workout Post
+        + User Profile Pic 
+        + Username 
+        + Title 
+        + Date 
+        + Description 
+        + Map Screen Shot 
+    - Footer 
+  * Workout Show 
+    - Nav Bar 
+    - Workout DetailsContainer
+      * User Info 
+        + User Profile Pic 
+        + Username 
+        + Title 
+        + Date 
+        + Description 
+      * Stats Info 
+        + Distance 
+        + Duration 
+        + Elevation Gain 
+        + Speed (Average)
+    - Work Out Route Container 
+      - Google Maps API 
+    - Elevation Gain Graph Container 
+    - Footer 
+
+### Routes 
+  * Routes Create 
+    - Nav Bar 
+    - Google Map Container
+      * Click to add route 
+      * Route Details container 
+        + Route Type 
+        + Distance 
+        + Estimated Duration 
+        + Elevation Gain 
+    -Footer 
+  * Routes Index 
+    - NavBar  
+    - Page Title Container
+      * Title (My Routes)
+      * Button to Create New Route 
+    - Routes Index Container 
+      * Workout Type Selector 
+      * Route
+        + Google Map Screenshot 
+        + Route Details 
+          - Title 
+          - Distance 
+          - Elevation Gain 
+          - Estimated Moving Time 
+    - Footer 
+  * Routes Show 
+    - Nav Bar
+    - Route Title Container 
+      * Title 
+    - Route Container 
+      * GOOGLE MAP API 
+    - Route Details Container
+      *  Title 
+      * Distance 
+      * Elevation Gain 
+      * Estimated Moving Time 
+    - Elevation Gain Graph Container
+    - Footer 
+  
 
 
-
-# NavBar<br>
-NavBar<br>
-Components:<br>
-SessionButtonsContainer + SessionButtons<br>
-State: session<br>
-
-# Session<br>
-SessionFormContainer + SessionForm<br>
-Route: /#/login and /#/signup<br>
-State: errors.login<br>
